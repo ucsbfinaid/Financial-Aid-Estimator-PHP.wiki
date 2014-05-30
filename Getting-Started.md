@@ -10,6 +10,7 @@ To begin using the EFC calculator, complete the following steps:
 spl_autoload_register(function ($class) {
 
 	// NOTE: Update this code to point to the location of your "src" directory
+	// if it's not in the same directory as this file
 	include 'src/' . $class . '.php';
 	
 });
@@ -20,6 +21,7 @@ use Ucsb\Sa\FinAid\AidEstimation\EfcCalculation\HouseholdMember;
 use Ucsb\Sa\FinAid\AidEstimation\Utility\EfcCalculatorFactory;
 
 // NOTE: Update this code code to point to the location of your "constants" directory
+// if it's not in the same directory as this file
 EfcCalculatorFactory::$constantsPath = 'constants/';
 
 $calculator = EfcCalculatorFactory::getEfcCalculator("1314");
