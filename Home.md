@@ -1,0 +1,1 @@
+Welcome to the wiki for the **PHP Financial Aid Estimator project**!
