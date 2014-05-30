@@ -10,7 +10,6 @@ Thus, each institution's financial aid estimator will make use of one or more to
 The following code sample demonstrates one way in which these pieces could be combined in a web application for a particular institution:
 
 ```php
-<?php
 spl_autoload_register(function ($class) {
     include 'src/' . $class . '.php';
 });
