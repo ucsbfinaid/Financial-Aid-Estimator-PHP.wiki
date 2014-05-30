@@ -1,1 +1,8 @@
 Welcome to the wiki for the **PHP Financial Aid Estimator project**!
+
+* [Getting Started](Getting-Started)
+* [Validating User Input](Validating-User-Input)
+* [Simplified Formula](Simplified-Formula)
+* [Cost of Attendance Estimator](Cost-of-Attendance-Estimator)
+* [Using Award Ranges](Using-Award-Ranges)
+* [Integrating an Institution's Financial Aid Formula](Integrating-an-Institution's-Financial-Aid-Formula)
