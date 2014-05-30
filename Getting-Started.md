@@ -3,7 +3,7 @@ To begin using the EFC calculator, complete the following steps:
 1. Download the [latest source code](https://github.com/ucsbfinaid/Financial-Aid-Estimator-PHP/archive/master.zip)
 2. Upload the `src` directory to a location on your web server
 3. Upload the `constants` directory to a location on your web server as well
-3. Create a PHP file with the following code:
+4. Create a PHP file with the following code:
 
 ```php
 // Configure autoloading
