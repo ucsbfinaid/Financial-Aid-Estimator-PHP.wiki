@@ -63,11 +63,11 @@ if ($validator->hasErrors())
 else
 {
 	// Calculate EFC
-	$calculator = EfcCalculatorFactory::getEfcCalculator("1314");
+	$calculator = EfcCalculatorFactory::getEfcCalculator("1617");
 	$profile = $calculator->getDependentEfcProfile($args);
 
 	// Determine Cost of Attendance
-	$coaEstimator = CostOfAttendanceEstimatorFactory::GetCostOfAttendanceEstimator("1314");
+	$coaEstimator = CostOfAttendanceEstimatorFactory::GetCostOfAttendanceEstimator("1617");
 	$coa = $coaEstimator->getCostOfAttendance(EducationLevel::Undergraduate, HousingOption::OnCampus);
 
 	// Use calculated EFC values and COA values to estimate financial aid
