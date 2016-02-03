@@ -24,7 +24,7 @@ use Ucsb\Sa\FinAid\AidEstimation\Utility\EfcCalculatorFactory;
 // if it's not in the same directory as this file
 EfcCalculatorFactory::$constantsPath = 'constants/';
 
-$calculator = EfcCalculatorFactory::getEfcCalculator("1314");
+$calculator = EfcCalculatorFactory::getEfcCalculator("1617");
 
 $arguments = new DependentEfcCalculatorArguments();
 $arguments->monthsOfEnrollment = 9;
