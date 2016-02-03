@@ -3,10 +3,10 @@ The PHP Financial Aid Estimator project includes a utility for easily estimating
 1. Download the [latest source code](https://github.com/ucsbfinaid/Financial-Aid-Estimator-PHP/archive/master.zip)
 2. Upload the `src` directory to a location on your web server
 3. Upload the `constants` directory to a location on your web server as well
-4. Create a file within the `constants` directory named `AidEstimationConstants1314` with the following code:
+4. Create a file within the `constants` directory named `AidEstimationConstants1617` with the following code:
 
 ```php
-class AidEstimationConstants1314
+class AidEstimationConstants1617
 {
    // Out-of-State Fees
    public $outOfStateFees = 5879;
@@ -146,7 +146,7 @@ use Ucsb\Sa\FinAid\AidEstimation\Utility\CostOfAttendanceEstimatorFactory;
 // NOTE: Update this code code to point to the location of your "constants" directory
 CostOfAttendanceEstimatorFactory::$constantsPath = 'constants/';
 
-$coaEstimator = CostOfAttendanceEstimatorFactory::getCostOfAttendanceEstimator("1314");
+$coaEstimator = CostOfAttendanceEstimatorFactory::getCostOfAttendanceEstimator("1617");
 $coa = $coaEstimator->getCostOfAttendance(EducationLevel::Undergraduate, HousingOption::OffCampus);
 
 $item = $coa->items[0];
