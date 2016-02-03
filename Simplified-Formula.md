@@ -53,7 +53,7 @@ if ($validator->hasErrors())
 else
 {
 	// Calculate EFC
-	$calculator = EfcCalculatorFactory::getEfcCalculator("1314");
+	$calculator = EfcCalculatorFactory::getEfcCalculator("1617");
 	$profile = $calculator->getDependentEfcProfile($args);
 
 	echo $profile->expectedFamilyContribution;
